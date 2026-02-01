@@ -4,6 +4,8 @@ This project is a React-based replica of the APURA website, focusing on data pri
 
 ---
 
+## for global preview : https://thumbstack-gilt.vercel.app/
+
 ## Live Preview
 
 After running locally, access the app at: [http://localhost:5173]
@@ -27,8 +29,8 @@ After running locally, access the app at: [http://localhost:5173]
 Make sure you have **Node.js** and **npm** installed.
 
 ### Installation
-git clone <repo-url> //clone the repo in your local pc
-cd <repo>
+git clone <https://github.com/Arun-IIITD/thumbstack> 
+cd <thumbstack>
 npm install
 npm run dev
 

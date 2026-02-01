@@ -22,7 +22,23 @@
   color: #222;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 700px) {
+  .hero {
+    padding: 80px 24px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 16px;
+    color: #333; 
+
+  }
+}
+
+@media (max-width: 375px) {
   .hero {
     padding: 80px 24px;
   }
@@ -70,15 +86,14 @@
 }
 
 /* Responsive */
-@media (max-width: 900px) {
+@media (max-width: 700px) {
   .features {
     grid-template-columns: repeat(2, 1fr);
   }
 }
-
-@media (max-width: 500px) {
+@media (max-width: 375px) {
   .features {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 

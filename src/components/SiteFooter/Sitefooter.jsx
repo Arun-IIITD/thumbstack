@@ -1,6 +1,11 @@
 import "./SiteFooter.css";
-import { FaLinkedin, FaInstagram, FaYoutube, FaTwitter } from 'react-icons/fa';
-
+import europeImg from "../../assets/eur.png";
+import {
+  FaLinkedin,
+  FaInstagram,
+  FaYoutube,
+  FaTwitter
+} from "react-icons/fa";
 
 export default function SiteFooter() {
   return (
@@ -9,7 +14,6 @@ export default function SiteFooter() {
 
         {/* LEFT SIDE */}
         <div className="footer-left">
-
           <h4 className="footer-logo">APURA CLOUD</h4>
 
           <div className="footer-columns">
@@ -34,7 +38,6 @@ export default function SiteFooter() {
             </div>
 
             <div>
-              <p className="footer-title">Company</p>
               <ul>
                 <li>Help us on our journey</li>
                 <li>Terms & Conditions</li>
@@ -44,30 +47,42 @@ export default function SiteFooter() {
           </div>
 
           {/* SOCIAL */}
-        <div className="footer-social">
-  <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
-    <FaLinkedin />
-  </a>
-  <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
-    <FaInstagram />
-  </a>
-  <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">
-    <FaYoutube />
-  </a>
-  <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer">
-    <FaTwitter />
-  </a>
-</div>
-
+          <div className="footer-social">
+            <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">
+              <FaLinkedin />
+            </a>
+            <a href="https://www.instagram.com" target="_blank" rel="noreferrer">
+              <FaInstagram />
+            </a>
+            <a href="https://www.youtube.com" target="_blank" rel="noreferrer">
+              <FaYoutube />
+            </a>
+            <a href="https://www.twitter.com" target="_blank" rel="noreferrer">
+              <FaTwitter />
+            </a>
+          </div>
 
           <p className="footer-copy">
             © 2025 Apura Cloud. All rights reserved.
           </p>
         </div>
 
-        {/* RIGHT SIDE (EU MAP) */}
+        {/* RIGHT SIDE */}
         <div className="footer-right">
-          <svg viewBox="0 0 500 400" className="footer-map">
+          {/* Europe image */}
+          <img
+            src={europeImg}
+            alt="Europe map"
+            className="europe-img"
+          />
+
+          {/* SVG overlay */}
+          <svg
+            viewBox="0 0 500 400"
+            className="footer-map"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            {/* Europe silhouette */}
             <path
               d="
                 M110 70 L180 60 L250 80 L290 120 L330 115 L360 150
@@ -77,11 +92,13 @@ export default function SiteFooter() {
               fill="#333"
             />
 
-            {[...Array(12)].map((_, i) => {
+            {/* EU stars */}
+            {Array.from({ length: 12 }).map((_, i) => {
               const cx = 250;
               const cy = 190;
-              const r = 70;
+              const r = 140; // ✅ safe radius
               const angle = (i * 360) / 12;
+
               const x = cx + r * Math.cos((angle * Math.PI) / 180);
               const y = cy + r * Math.sin((angle * Math.PI) / 180);
 

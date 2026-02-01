@@ -18,6 +18,11 @@ h1{
   border-bottom: 1px solid #ddd;
   border-radius: 18px;
   margin-bottom: 10px;
+  border-bottom: 1px solid black; /* line breaker */
+}
+
+.stage-row:last-child {
+  border-bottom: none;
 }
 
 /* LEFT */
@@ -103,10 +108,11 @@ h1{
 }
 
 /* RESPONSIVE */
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .stage-row {
     grid-template-columns: 1fr;
     gap: 14px;
+     
   }
 
   .stage-right {

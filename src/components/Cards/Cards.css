@@ -22,6 +22,7 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  width: 100%;
 }
 
 /* Card colors */
@@ -79,8 +80,51 @@
 }
 
 /* Responsive */
-@media (max-width: 900px) {
+@media (max-width: 700px) {
+  .products {
+    padding: 40px 20px; /* less padding for mobile */
+  }
+
+  .products-title {
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  /* Stack cards vertically */
   .products-cards {
     flex-direction: column;
+    gap: 16px; /* smaller gap */
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Card adjustments */
+  .card {
+    width: 100%;
+    height: 250px;
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .card-subtitle {
+    font-size: 14px;
+  }
+
+  .card-title {
+    font-size: 20px; /* slightly bigger than 14px for readability */
+    margin-bottom: 12px;
+  }
+
+  .card-desc {
+    font-size: 12px;
+    margin-bottom: 20px;
+  }
+
+  /* Buttons full-width and smaller text */
+  .btn {
+    width: 100%;
+    font-size: 12px;
+    padding: 10px;
   }
 }

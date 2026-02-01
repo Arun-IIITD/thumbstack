@@ -1,7 +1,12 @@
 .about-wrapper {
-  padding: 60px;
-  background: #fff;
+
   width: 100%;
+  min-height: 100vh;        /* full viewport height */
+  padding: 60px;
+  display: flex;
+  align-items: center;      /* vertically centers content */
+  justify-content: center;  /* horizontally centers content */
+  box-sizing: border-box;
 }
 
 .about-card {
@@ -54,40 +59,103 @@
 
 /* RIGHT */
 .about-right {
-  width: 45%;
+  position: relative;
+  width: 60%;
+  height: 60%;
+  background: #222;
+  max-width: 600px;
 }
 
-.europe-svg {
+.europe-img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  background: #222;
+}
+
+.about-right .europe-img {
   width: 100%;
   height: auto;
+  display: block;
+
+  /* Fade edges */
+  -webkit-mask-image: radial-gradient(
+    ellipse at center,
+    black 60%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    ellipse at center,
+    black 60%,
+    transparent 100%
+  );
 }
+
 
 .star {
   fill: #ffffff;
-  font-size: 26px;
+  font-size: 46px;
+}
+
+.europe-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
 }
 
 
 
 
 /* RESPONSIVE */
-@media (max-width: 900px) {
-  .about-card {
-    flex-direction: column;
-    padding: 40px;
+@media (max-width: 375px) {
+  /* Make card bigger and vertical */
+
+  .about-wrapper{
+  min-height: 100vh;      /* full screen height on mobile */
+  padding: 40px 20px;     /* reduce padding for small screens */
   }
 
+  .about-card {
+    flex-direction: column;
+    padding: 60px 20px; /* increase vertical padding */
+    min-height: 500px;  /* ensures card is tall enough */
+    width: 100%;        /* full width */
+  }
+
+  /* Left and right sections full width */
   .about-left,
   .about-right {
     width: 100%;
     max-width: 100%;
   }
 
+  /* Make title bigger */
   .about-title {
-    font-size: 42px;
+    font-size: 24px; /* increase from 42px */
+    line-height: 1.2;
   }
 
+  /* Make description slightly bigger */
+  .about-desc {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  /* Add space between left and right content */
   .about-right {
     margin-top: 40px;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+  }
+
+  .about-btn {
+    font-size: 10px;
+    padding: 12px 20px;
+    width: 100%;
   }
 }

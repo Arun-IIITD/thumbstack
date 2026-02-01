@@ -4,6 +4,7 @@ export default function Navbar() {
   return (
     <nav className="navbar">
       <div className="logo">APURA</div>
+
       <div className="nav-links">
         <a href="#">Product ▾</a>
         <a href="#">Road map ▾</a>
@@ -12,6 +13,12 @@ export default function Navbar() {
         <a href="#">Contact us</a>
 
       </div>
+
+       <div className="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
     </nav>
   );
 }

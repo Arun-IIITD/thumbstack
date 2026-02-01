@@ -9,7 +9,7 @@ export default function Hero() {
       <h1>By Europeans,for Europeans</h1>
 
       <h4 style={{color: "black", fontWeight: "light"}}>
-      Privacy and security that europeans need, demand and expect. Without giving <br/> 
+      Privacy and security that europeans need, demand and expect. Without giving 
       other nations control over our data.
       </h4>
      
