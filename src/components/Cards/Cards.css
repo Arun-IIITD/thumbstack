@@ -1,0 +1,86 @@
+.products {
+  padding: 60px 80px;
+  background: #fff;
+}
+
+.products-title {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+/* Cards layout */
+.products-cards {
+  display: flex;
+  gap: 24px;
+}
+
+/* Common card styles */
+.card {
+  flex: 1;
+  padding: 32px;
+  border-radius: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Card colors */
+.card-primary {
+  background: #efff6b; /* lime green */
+}
+
+.card-muted {
+  background: #ededeb;
+}
+
+/* Text */
+.card-subtitle {
+  font-size: 16px;
+  color: #1a7f37;
+  margin-bottom: 6px;
+}
+
+.card-subtitle.muted {
+  color: #9b9b9b;
+}
+
+.card-title {
+  font-size: 26px;
+  margin-bottom: 16px;
+}
+
+.card-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn-light {
+  background: #fff;
+}
+
+.btn-dark {
+  background: #111;
+  color: #fff;
+}
+
+.btn-muted {
+  background: #d9d9d7;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .products-cards {
+    flex-direction: column;
+  }
+}
